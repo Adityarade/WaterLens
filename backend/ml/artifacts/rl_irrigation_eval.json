@@ -1,0 +1,55 @@
+{
+  "model_name": "WaterLens PPO Irrigation Policy",
+  "algorithm": "PPO (Actor-Critic MLP [64, 64])",
+  "framework": "Stable-Baselines3 + PyTorch 2.12.0+cpu",
+  "environment": "WaterLensIrrigationEnv (FAO-56 Penman-Monteith)",
+  "training": {
+    "total_timesteps": 35000,
+    "episode_days": 90,
+    "duration_seconds": 75.01,
+    "seed": 42
+  },
+  "eval_episodes": 15,
+  "benchmarks": {
+    "ppo_agent": {
+      "mean_reward": 190.27,
+      "std_reward": 7.66,
+      "mean_water_mm": 463.2,
+      "mean_pump_runtime_min": 1158.0,
+      "mean_stress_days": 0.0,
+      "stress_prevention_pct": 100.0,
+      "mean_overwater_days": 0.13,
+      "optimal_zone_pct": 97.33,
+      "mean_soil_moisture": 47.66
+    },
+    "fixed_timer_baseline": {
+      "mean_reward": -196.21,
+      "std_reward": 360.04,
+      "mean_water_mm": 524.0,
+      "mean_pump_runtime_min": 1310.0,
+      "mean_stress_days": 14.93,
+      "stress_prevention_pct": 83.41,
+      "mean_overwater_days": 1.07,
+      "optimal_zone_pct": 55.85,
+      "mean_soil_moisture": 49.85
+    },
+    "threshold_rule_baseline": {
+      "mean_reward": 174.56,
+      "std_reward": 9.62,
+      "mean_water_mm": 456.73,
+      "mean_pump_runtime_min": 1245.0,
+      "mean_stress_days": 0.0,
+      "stress_prevention_pct": 100.0,
+      "mean_overwater_days": 0.07,
+      "optimal_zone_pct": 98.44,
+      "mean_soil_moisture": 43.3
+    }
+  },
+  "comparison_vs_timer": {
+    "water_saved_pct": 11.6,
+    "pump_runtime_reduction_pct": 11.6,
+    "reward_gain": 386.48
+  },
+  "checkpoint_path": "C:\\Users\\adity\\.gemini\\antigravity\\scratch\\WaterLens\\backend\\ml\\artifacts\\ppo_irrigation.zip",
+  "evaluated_at": "2026-12-08T17:22:07.804639+00:00"
+}

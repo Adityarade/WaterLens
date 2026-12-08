@@ -117,13 +117,14 @@ export default function CropHealth() {
     
     try {
       const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), 2500);
+      const timeoutId = setTimeout(() => controller.abort(), 8000);
       
       const res = await fetch(`${API_BASE_URL}/api/ai/crop-health`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ 
           symptoms: symptoms || (imagePreview ? "Visual leaf scan attached" : "General crop health inspection"),
+          image_base64: imagePreview || null,
           language: displayLang
         }),
         signal: controller.signal

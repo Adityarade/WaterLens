@@ -33,3 +33,6 @@ logs/
 Thumbs.db
 .vscode/
 .idea/
+
+# Generated ML training datasets (reproducible via python -m ml.train_all)
+backend/ml/data/

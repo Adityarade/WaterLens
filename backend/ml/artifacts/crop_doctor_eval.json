@@ -1,0 +1,217 @@
+{
+  "model_name": "LeafPathologyNet",
+  "architecture": "Residual Depthwise-Separable CNN + Squeeze-and-Excitation",
+  "framework": "PyTorch 2.12.0+cpu",
+  "device": "cpu",
+  "trainable_parameters": 318374,
+  "image_size": 160,
+  "classes": [
+    "healthy",
+    "early_blight",
+    "leaf_rust",
+    "yellow_mosaic",
+    "powdery_mildew",
+    "leaf_curl_pest"
+  ],
+  "splits": {
+    "train": 504,
+    "val": 108,
+    "test": 108
+  },
+  "training": {
+    "epochs": 12,
+    "batch_size": 24,
+    "learning_rate": 0.0015,
+    "duration_seconds": 272.38,
+    "best_val_macro_f1": 1.0,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.1657,
+        "val_loss": 1.0743,
+        "val_accuracy": 0.6019,
+        "val_macro_f1": 0.5418
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5867,
+        "val_loss": 0.1877,
+        "val_accuracy": 0.963,
+        "val_macro_f1": 0.9629
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.4268,
+        "val_loss": 0.0853,
+        "val_accuracy": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.3944,
+        "val_loss": 0.0712,
+        "val_accuracy": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.3286,
+        "val_loss": 0.0945,
+        "val_accuracy": 0.9722,
+        "val_macro_f1": 0.972
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.3009,
+        "val_loss": 0.0617,
+        "val_accuracy": 0.9907,
+        "val_macro_f1": 0.9907
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.3,
+        "val_loss": 0.0474,
+        "val_accuracy": 0.9907,
+        "val_macro_f1": 0.9907
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.2978,
+        "val_loss": 0.0373,
+        "val_accuracy": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.2718,
+        "val_loss": 0.0468,
+        "val_accuracy": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.269,
+        "val_loss": 0.0384,
+        "val_accuracy": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.2666,
+        "val_loss": 0.0388,
+        "val_accuracy": 1.0,
+        "val_macro_f1": 1.0
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.2795,
+        "val_loss": 0.0387,
+        "val_accuracy": 1.0,
+        "val_macro_f1": 1.0
+      }
+    ]
+  },
+  "test_metrics": {
+    "loss": 0.0387,
+    "accuracy": 1.0,
+    "top2_accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "expected_calibration_error": 0.0377,
+    "mean_confidence": 0.9623,
+    "avg_latency_ms": 7.355,
+    "num_samples": 108,
+    "confusion_matrix": [
+      [
+        18,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        18,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        18,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        18,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        18
+      ]
+    ],
+    "per_class": {
+      "healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 18
+      },
+      "early_blight": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 18
+      },
+      "leaf_rust": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 18
+      },
+      "yellow_mosaic": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 18
+      },
+      "powdery_mildew": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 18
+      },
+      "leaf_curl_pest": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 18
+      }
+    }
+  },
+  "checkpoint_path": "C:\\Users\\adity\\.gemini\\antigravity\\scratch\\WaterLens\\backend\\ml\\artifacts\\crop_doctor_cnn.pt",
+  "evaluated_at": "2026-12-08T16:55:57.313684+00:00"
+}
